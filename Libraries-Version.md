@@ -1,6 +1,6 @@
-** You must use Haxe version 4.2.5 exactly. Newer versions may throw errors. **
+**You must use Haxe version 4.2.5 exactly. Newer versions may throw errors.**
 
-** To build/compile without errors, make sure you have the following haxelib versions installed: **
+**To build/compile without errors, make sure you have the following haxelib versions installed:**
 
 - flixel-addons: 3.3.0
 
